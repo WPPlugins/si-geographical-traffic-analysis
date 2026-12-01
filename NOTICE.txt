@@ -1,0 +1,24 @@
+SI Geographical Traffic Analysis
+Third-Party Notices
+
+DB-IP Country Lite Data
+----------------
+
+This product includes DB-IP Country Lite data provided by DB-IP,
+licensed under Creative Commons Attribution 4.0
+International (CC BY 4.0).
+
+License: https://creativecommons.org/licenses/by/4.0/
+Attribution: IP address data powered by DB-IP
+https://db-ip.com/
+
+MaxMind DB Reader
+-----------------
+
+This product uses the MaxMind DB Reader library.
+
+Version: 1.15.0
+Source: https://github.com/maxmind/MaxMind-DB-Reader-php
+
+The library's license is included at:
+lib/MaxMind-db-reader/LICENSE
